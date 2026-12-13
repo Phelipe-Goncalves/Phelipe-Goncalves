@@ -15,4 +15,4 @@ Estudante de **Análise e Desenvolvimento de Sistemas** (2º semestre), focado e
 
 ### 📫 Contato
 * **LinkedIn:** https://www.linkedin.com/in/phelipe-goncalves-dev/
-* **E-mail:** phelipepessoal01@gmail.com
+* **E-mail:** phelipe01goncalves@gmail.com
